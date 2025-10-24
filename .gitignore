@@ -1,0 +1,28 @@
+# Unity default ignore
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+# IDE files
+.vs/
+.vscode/
+# Unity auto-generated
+ExportedObj/
+.consulo/
+.idea/
+# Mac / Windows hidden files
+.DS_Store
+Thumbs.db
+# Test results
+*.pidb
+*.suo
+*.user
+*.userprefs
+# Unity auto-generated project files
+*.csproj
+*.sln
+*.slnx
